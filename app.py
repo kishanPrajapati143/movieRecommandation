@@ -9,7 +9,7 @@ def fetch_poster(movie_id):
     return data['poster_path']    
 
 
-def recommand(movie):
+def recommend(movie):
     movie_index = movies[movies['title'] == movie].index[0]
     distances = similarity[movie_index]
     movies_list = sorted(list(enumerate(distances)), reverse=True, key=lambda x: x[1])[1:6]
