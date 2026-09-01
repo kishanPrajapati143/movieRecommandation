@@ -31,7 +31,7 @@ movies_dict = movies['title'].values
 st.title("movie recommender system")
 
 select_movie_name = st.selectbox('Select a movie', movies['title'].values)
-if st.button("recommand"):
+if st.button("recommend"):
     recommandations = recommend(select_movie_name)
     for i in recommandations:
         st.write(i)
